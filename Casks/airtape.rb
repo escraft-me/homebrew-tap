@@ -1,6 +1,6 @@
 cask "airtape" do
-  version "1.0.0"
-  sha256 "af3acfbdf5303adb12aa6bacc48c826e1d202067ad59931a9314f20601c2a34c"
+  version "1.0.1"
+  sha256 "f708c2753188125cd60295de4e209793c349870f0b53ec82398c93a79b299e4c"
 
   url "https://github.com/escraft-me/AirTape/releases/download/v#{version}/AirTape-#{version}.dmg"
   name "AirTape"
@@ -12,7 +12,7 @@ cask "airtape" do
   app "AirTape.app"
 
   caveats <<~EOS
-    AirTape v1.0.0 is ad-hoc signed and has not been notarized by Apple.
+    AirTape v#{version} is ad-hoc signed and has not been notarized by Apple.
     Verify the download before using --no-quarantine or running:
       xattr -dr com.apple.quarantine /Applications/AirTape.app
   EOS
